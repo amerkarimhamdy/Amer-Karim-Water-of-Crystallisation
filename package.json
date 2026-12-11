@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-hydrates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Water of crystallisation: the percentage of water, the number of waters per formula unit and the hydrate formula, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
